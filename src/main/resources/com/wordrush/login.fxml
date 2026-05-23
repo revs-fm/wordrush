@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.wordrush.controller.LoginController"
+      alignment="CENTER" spacing="16"
+      prefWidth="420" prefHeight="520"
+      style="-fx-background-color: #f5f0e8; -fx-padding: 30;">
+
+    <Label text="WORD RUSH"
+           style="-fx-font-size: 36px; -fx-font-weight: bold; -fx-text-fill: #4a7a4a;"/>
+    <Label text="Login or Register to play"
+           style="-fx-font-size: 14px; -fx-text-fill: #7a7a6a;"/>
+
+    <VBox spacing="8" alignment="CENTER" maxWidth="300">
+        <Label text="Username"
+               style="-fx-font-size: 12px; -fx-text-fill: #7a7a6a;"/>
+        <TextField fx:id="usernameField" promptText="Enter username" maxWidth="280"
+                   style="-fx-background-color: #ffffff; -fx-border-color: #c8c0a8; -fx-border-radius: 6; -fx-background-radius: 6; -fx-text-fill: #2a2a2a; -fx-prompt-text-fill: #aaaaaa; -fx-font-size: 14px; -fx-padding: 8 12;"/>
+
+        <Label text="Password"
+               style="-fx-font-size: 12px; -fx-text-fill: #7a7a6a;"/>
+        <PasswordField fx:id="passwordField" promptText="Enter password" maxWidth="280"
+                       style="-fx-background-color: #ffffff; -fx-border-color: #c8c0a8; -fx-border-radius: 6; -fx-background-radius: 6; -fx-text-fill: #2a2a2a; -fx-prompt-text-fill: #aaaaaa; -fx-font-size: 14px; -fx-padding: 8 12;"/>
+    </VBox>
+
+    <Label fx:id="messageLabel" text="" wrapText="true" maxWidth="280"
+           style="-fx-font-size: 13px; -fx-text-fill: #cc4444; -fx-min-height: 18;"/>
+
+    <HBox spacing="12" alignment="CENTER">
+        <Button fx:id="loginButton" text="Login" onAction="#handleLogin" prefWidth="130"
+                style="-fx-background-color: #4a7a4a; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-font-size: 14px; -fx-padding: 10 20; -fx-background-radius: 6; -fx-cursor: hand;"/>
+        <Button fx:id="registerButton" text="Register" onAction="#handleRegister" prefWidth="130"
+                style="-fx-background-color: #ffffff; -fx-text-fill: #4a7a4a; -fx-border-color: #4a7a4a; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-size: 14px; -fx-padding: 10 20; -fx-cursor: hand;"/>
+    </HBox>
+</VBox>

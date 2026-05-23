@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.wordrush.controller.GameController"
+            prefWidth="760" prefHeight="580"
+            style="-fx-background-color: #f5f0e8;">
+
+    <top>
+        <HBox spacing="24" alignment="CENTER"
+              style="-fx-background-color: #eae5d8; -fx-padding: 10 20; -fx-border-color: #c8c0a8; -fx-border-width: 0 0 2 0;">
+            <Label fx:id="difficultyLabel" text="Difficulty: Easy"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2a2a2a;"/>
+            <Label fx:id="timerLabel" text="Time: 60"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #cc4444;"/>
+            <Label fx:id="livesLabel" text="Lives: 5"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2a2a2a;"/>
+            <Label fx:id="wpmLabel" text="WPM: 0"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2a2a2a;"/>
+            <Label fx:id="scoreLabel" text="Score: 0"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2a2a2a;"/>
+            <Label fx:id="accuracyLabel" text="Accuracy: 100.0%"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #2a2a2a;"/>
+        </HBox>
+    </top>
+
+    <center>
+        <Pane fx:id="gamePane" prefWidth="760" prefHeight="450"
+              style="-fx-background-color: #ffffff;"/>
+    </center>
+
+    <bottom>
+        <HBox spacing="12" alignment="CENTER"
+              style="-fx-background-color: #eae5d8; -fx-padding: 10 20; -fx-border-color: #c8c0a8; -fx-border-width: 2 0 0 0;">
+            <TextField fx:id="inputField"
+                       promptText="Type the falling word, press Enter..."
+                       prefWidth="440"
+                       style="-fx-background-color: #ffffff; -fx-border-color: #5a9a5a; -fx-border-radius: 6; -fx-background-radius: 6; -fx-text-fill: #2a2a2a; -fx-prompt-text-fill: #aaaaaa; -fx-font-size: 16px; -fx-padding: 10 14;"/>
+            <Button fx:id="submitButton"
+                    text="Save Score &amp; Continue"
+                    onAction="#handleSubmitScore"
+                    disable="false"
+                    prefWidth="200"
+                    style="-fx-background-color: #4a7a4a; -fx-text-fill: #ffffff; -fx-font-weight: bold; -fx-font-size: 14px; -fx-padding: 10 20; -fx-background-radius: 6; -fx-cursor: hand;"/>
+            <Button text="Quit" onAction="#handleQuit" prefWidth="80"
+                    style="-fx-background-color: transparent; -fx-text-fill: #cc4444; -fx-border-color: #cc4444; -fx-border-radius: 6; -fx-background-radius: 6; -fx-font-size: 14px; -fx-padding: 10 20; -fx-cursor: hand;"/>
+        </HBox>
+    </bottom>
+</BorderPane>
